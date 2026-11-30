@@ -101,7 +101,7 @@ class FirebaseService extends DbService {
   FutureResult<PairingCode> readPairingCode({int turbineId = 0}) async {
     try {
       final snap = await firestore
-          .collection("pairing_codes")
+          .collection("pairing_codes_with_status")
           .where("turbine_id", isEqualTo: turbineId)
           .limit(1)
           .get();
