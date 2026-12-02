@@ -1,5 +1,3 @@
-import 'dart:convert';
-
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:windenergy/features/data/services/db_service.dart';
 import 'package:windenergy/features/data/services/supabase/models/profile_supabase_model.dart';
