@@ -1,3 +1,4 @@
+import 'package:google_fonts/google_fonts.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:windenergy/features/ui/core/themes/default.dart';
 
@@ -9,7 +10,7 @@ class HintLabel1 extends StatelessWidget{
   Widget build(BuildContext context) {
     return Text(
       text,
-      style: TextStyle(fontSize: 16, height: 1.5, color: DefaultColors.muted),
+      style: GoogleFonts.inter(fontSize: 16, height: 1.5, color: DefaultColors.muted),
     );
   }
 }
@@ -22,7 +23,7 @@ class HintLabel2 extends StatelessWidget{
   Widget build(BuildContext context) {
     return Text(
       text,
-      style: TextStyle(fontSize: 15, height: 1.5, color: DefaultColors.muted),
+      style: GoogleFonts.inter(fontSize: 15, height: 1.5, color: DefaultColors.muted),
     );
   }
 }

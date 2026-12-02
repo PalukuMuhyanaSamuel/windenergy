@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DefaultColors {
   static const background = Color(0xFFF4F7F6);

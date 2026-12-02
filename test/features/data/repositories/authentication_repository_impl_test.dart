@@ -1,6 +1,4 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:get_it/get_it.dart';
-import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:windenergy/features/data/repositories/authentication_repository_impl.dart';
 import 'package:windenergy/features/data/services/db_service.dart';
 import 'package:mocktail/mocktail.dart';
