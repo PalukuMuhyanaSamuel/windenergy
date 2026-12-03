@@ -3,7 +3,7 @@ import 'package:windenergy/features/domain/entities/turbine.dart';
 
 class TurbineSupabaseModel extends Turbine {
 
-  TurbineSupabaseModel({
+  const TurbineSupabaseModel({
     super.id,
     super.customName,
     super.position,

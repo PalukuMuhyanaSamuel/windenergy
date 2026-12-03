@@ -11,7 +11,7 @@ class TurbineStatusIndicator extends StatelessWidget {
     this.label = "",
     this.onLine = false,
   }) : _background = onLine ? DefaultColors.successBg : const Color(0xFFE8ECEC),
-       _foreground = onLine ? DefaultColors.successBg : const Color(0xFF3B4F52);
+       _foreground = onLine ? DefaultColors.successFg : const Color(0xFF3B4F52);
 
   @override
   Widget build(BuildContext context) {

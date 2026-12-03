@@ -17,7 +17,7 @@ class PairingCodeFirebaseModel {
   }
 
   static Map<String, dynamic> toMap({
-    int? id,
+    required int id,
     required int turbineId,
     required String codeHash,
     required String status,
@@ -25,7 +25,7 @@ class PairingCodeFirebaseModel {
     DateTime? validatedAt,
   }) {
     return {
-      if (id != null) 'id': id,
+      'id': id,
       'turbine_id': turbineId,
       'code_hash': codeHash,
       'status': status,

@@ -6,7 +6,6 @@ import 'package:windenergy/features/ui/core/widgets/custom_text_button.dart';
 import 'package:windenergy/features/ui/core/widgets/custom_text_form_field.dart';
 import 'package:windenergy/features/ui/core/widgets/headers.dart';
 import 'package:windenergy/features/ui/core/widgets/hint_labels.dart';
-import 'package:windenergy/features/ui/core/widgets/logo.dart';
 import 'package:windenergy/features/ui/core/widgets/term_validation.dart';
 
 class SignupPage extends StatefulWidget {
