@@ -7,7 +7,7 @@ void main() {
   runApp(MaterialApp(
     title: "windenergy",
     home: Material(
-      child: AddTurbinePage(),
+      child: TurbinesPage(),
     ),
   ));
 }
